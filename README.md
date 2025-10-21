@@ -1,5 +1,7 @@
 # 💫 About Me:
-Saya Adalah seorang Fullstack developer
+Halo! Saya Ricko Aditia, seorang Fullstack Developer dengan pengalaman lebih dari 8 tahun dalam membangun dan mengembangkan aplikasi berbasis web serta sistem manajemen yang efisien dan scalable.
+
+Saya memiliki keahlian mendalam di sisi front-end maupun back-end, serta terbiasa bekerja dengan berbagai teknologi modern seperti PHP, JavaScript, Node.js, Express.js, Python, MySQL, Oracle, Bootstrap, TailwindCSS, dan Git.
 
 
 ## 🌐 Socials:
